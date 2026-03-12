@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RedSegura | Redes y Seguridad</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#1E6BD6;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+font-size:22px;
+margin-left:20px;
+}
+
+.logo img{
+height:40px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+margin-right:20px;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:linear-gradient(120deg,#1E6BD6,#2ECC71);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero img{
+width:120px;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+margin-top:10px;
+}
+
+/* SECCIONES */
+
+section{
+padding:80px 10%;
+}
+
+section h2{
+color:#1E6BD6;
+margin-bottom:20px;
+font-size:32px;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* COLORES */
+
+.colores{
+display:flex;
+gap:20px;
+margin-top:20px;
+}
+
+.color-box{
+width:150px;
+height:80px;
+border-radius:8px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:bold;
+}
+
+.azul{background:#1E6BD6;}
+.verde{background:#2ECC71;}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+footer p{
+margin:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+<img src="imagenes/Diseño sin título.png" alt="Logo RedSegura">
+<span>RedSegura</span>
+</div>
+
+<ul>
+<li><a href="#empresa">Empresa</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#identidad">Identidad</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<img src="imagenes/Diseño sin título.png" alt="Logo RedSegura">
+
+<h1>RedSegura</h1>
+<p>Protegiendo tu mundo digital</p>
+
+</div>
+
+<!-- EMPRESA -->
+
+<section id="empresa">
+
+<h2>Sobre la empresa</h2>
+
+<p>
+RedSegura es una empresa especializada en instalación, mantenimiento y seguridad de redes informáticas.
+Nuestro objetivo es ofrecer soluciones tecnológicas seguras para empresas y usuarios que necesitan
+conexiones rápidas, fiables y protegidas.
+</p>
+
+<br>
+
+<p>
+Actualmente las redes informáticas son esenciales para el funcionamiento de cualquier empresa.
+Por ello, RedSegura ofrece servicios de instalación de redes, configuración de dispositivos,
+protección contra ataques informáticos y soporte técnico.
+</p>
+
+</section>
+
+<!-- SERVICIOS -->
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>Instalación de redes</h3>
+<p>Diseño e instalación de redes cableadas y wifi para empresas y hogares.</p>
+</div>
+
+<div class="card">
+<h3>Configuración de routers</h3>
+<p>Configuración segura de routers, switches y dispositivos de red.</p>
+</div>
+
+<div class="card">
+<h3>Seguridad informática</h3>
+<p>Protección frente a ataques, virus y accesos no autorizados.</p>
+</div>
+
+<div class="card">
+<h3>Soporte técnico</h3>
+<p>Asistencia técnica para solucionar problemas de red y conectividad.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- IDENTIDAD CORPORATIVA -->
+
+<section id="identidad">
+
+<h2>Identidad corporativa</h2>
+
+<p>
+La marca RedSegura es una marca mixta que combina el nombre de la empresa con un diseño visual.
+Este tipo de marca permite identificar la empresa de forma clara y profesional.
+</p>
+
+<br>
+
+<h3>Psicología del color</h3>
+
+<div class="colores">
+
+<div class="color-box azul">#1E6BD6</div>
+<div class="color-box verde">#2ECC71</div>
+
+</div>
+
+<br>
+
+<p>
+El color azul representa tecnología, confianza y profesionalidad.
+El color verde representa seguridad, estabilidad y protección.
+</p>
+
+<br>
+
+<h3>Tipografía</h3>
+
+<p>
+Se utiliza una tipografía Sans Serif moderna, ya que este tipo de letra es muy utilizada
+en empresas tecnológicas por su claridad y estilo profesional.
+</p>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p><b>Email:</b> contacto@redsegura.com</p>
+<p><b>Teléfono:</b> 600 000 000</p>
+<p><b>Alumno desarrollador:</b> Mario Avendaño Muñoz</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 RedSegura</p>
+<p>Proyecto de Diseño de Identidad Corporativa</p>
+
+</footer>
+
+</body>
+</html>
